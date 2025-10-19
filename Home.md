@@ -1,6 +1,3 @@
-دانشگاه آزاد اسلامی – واحد تهران شرق  
-درس: آشنایی با صنعت کامپیوتر  
-موضوع: توسعه وب فول‌استک  
-نام و نام خانوادگی : محمد مهرادفر  
-استاد: دکتر اسماعیل صادقی  
- شماره دانشجویی : 403269068
+Name : Mohamad Mehradfar
+Student number: 403269068
+Project tittle: Full-Stack Development (Frontend & Backend)
